@@ -29,14 +29,15 @@ Users should be able to:
 ---
 
 ## Screenshot
+![4 card SS](https://github.com/user-attachments/assets/55f04a9d-6966-4eda-9b43-d42ddf3ebd3d)
 
-![Four Card Feature Section Screenshot](./4%20card%20SS.jpg)
+
 
 ---
 
 ### Links
-- Solution URL: Add later  
-- Live Site URL: Add later  
+- Solution URL: https://github.com/Tetris7/four-card-feature-section-master.git 
+- Live Site URL: https://tetris7.github.io/four-card-feature-section-master/ 
 
 ---
 
